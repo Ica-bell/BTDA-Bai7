@@ -1,0 +1,91 @@
+.but
+{
+	margin-right: 10px;
+	height: 40px;
+	width: 80px;
+	font-size: 16px;
+	font-weight: bold;
+	background-color: rgba(225,225,225, 0.3);
+	border: none;
+	border-radius: 10px;
+	color: white;
+	margin-bottom: 15px;
+	cursor: pointer
+}
+
+.ND
+{
+	background-color: rgba(225, 225,225 , 0,3)
+}
+
+.button-toggle
+{
+	align-content: center;
+	justify-content: center;
+	display: flex
+}
+
+.back-to-top
+{
+	font-size: 30px;
+	justify-content: center;
+	display: flex
+}
+
+.un
+{
+	margin-bottom: 30px
+}
+
+.uu.hien-xanh
+{
+	background-color: #29B700;
+	border-radius: 7px;
+	font-size: 17px
+}
+
+.green.hien-xanh-la
+{
+	background-color: #29B700;
+	font-size: 26px
+}
+
+.nh.hien-do
+{
+	background-color: #BF0003;
+	border-radius: 7px;
+	font-size: 17px
+}
+
+.red.hien-do-lom
+{
+	background-color: #BF0003;
+	font-size: 26px
+}
+
+.green, .red
+{
+	user-select: none;
+	cursor: pointer;
+	transition: all 0.3s ease;
+}
+
+.green
+{
+	width: 110px;
+	padding: 5px;
+	border-radius: 8px
+}
+
+.red
+{
+	width: 160px;
+	padding: 5px;
+	border-radius: 8px
+}
+
+.uu, .nh
+{
+	padding: 5px;
+	transition: all 0.3s;
+}

@@ -1,0 +1,79 @@
+.content ul#box-content-1 li
+{
+	list-style: none
+}
+
+#box-1
+{
+  padding: 10px;
+  margin-top: 10px;
+  display: none;
+  background-color: rgba(225,225,225,0.2)
+}
+
+.trang 
+{
+    display: none
+}
+
+.trang.magic 
+{
+    display: block
+}
+
+.img {
+    display: flex; 
+    justify-content: center;
+    align-items: center; 
+    flex-wrap: wrap; 
+}
+
+.img > div 
+{}
+
+button#more
+{
+	border-radius: 5px;
+	padding: 5px;
+	border: none;
+	background-color: white;
+	box-shadow: 1px 1px 1px 2px rgba(128,128,128,1);
+	transition: all 0.3s ease
+}
+
+button#more:hover
+{
+	font-weight: bold;
+	padding: 7px;
+	border-radius: 10px
+}
+
+button#more:active
+{
+	box-shadow: none;
+	transform: translate(1px,2px)
+}
+
+button.p2
+{
+	border-radius: 10px;
+	padding: 7px;
+	border: none;
+	background-color: white;
+	margin-right: 10px;
+	box-shadow: 1px 2px 1px 2px rgba(128,128,128,0.7);
+	transition: all 0.3s ease
+}
+
+button.p2:active
+{
+	box-shadow: none;
+	transform: translate(1px,2px)
+}
+
+button:hover
+{
+	font-weight: bold;
+	padding: 9px;
+	border-radius: 15px
+}

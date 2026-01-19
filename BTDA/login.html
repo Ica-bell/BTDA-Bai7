@@ -1,0 +1,328 @@
+<!doctype html>
+<html><!-- InstanceBegin template="/Templates/layout.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<meta charset="utf-8">
+<!-- InstanceBeginEditable name="doctitle" -->
+<title>Đăng nhập</title>
+<!-- InstanceEndEditable -->
+	
+<!-- InstanceBeginEditable name="EditRegion1" -->
+<link type="text/css" href="Styles/css-login.css" rel="stylesheet">
+<!-- InstanceEndEditable -->
+	
+<link type="text/css" href="Styles/css-layout.css" rel="stylesheet">
+<!--	css viết tay cho layout-->
+
+	<script src="JavaScripts/jquery-3.7.1.js" type="text/javascript"></script>
+<!--	jQuery-->
+		
+	<script src="JavaScripts/bootstrap.bundle.min.js"></script>
+<!--	Bootstrasp (JavaScript)-->
+	
+<!-- InstanceBeginEditable name="EditRegion2" -->
+	<script src="JavaScripts/jv-login.js" type="text/javascript"></script>
+	
+	<link rel="shortcut icon" href="Images/icon/login.png">
+<!-- InstanceEndEditable -->
+	
+	<script src="JavaScripts/jv-layout.js" type="text/javascript"></script>
+<!--	Js viết tay-->
+<!-- InstanceBeginEditable name="head" -->
+<!-- InstanceEndEditable -->
+</head>
+<body>
+		<div id="header">
+			<header>
+				<h2>Wibu Store</h2>
+					<div class="user">
+						<a href="login.html">
+							<span>Đăng nhập</span>
+							<img src="Images/icon/user.png" alt="" width="30px" height="30px">
+						</a>
+					</div>
+			</header>
+		</div>
+			
+		<aside id="aside">
+			<div id="toggle-btn">
+       	 		<span>&#10095;</span> 
+			</div>
+			<div class="menutitle">
+				Dòng sản phẩm
+			</div>
+				<div class="menu">
+					<ul class="submenu">
+						<li class ="f"><a href="#">Figure Anime</a></li>
+						<li class ="f"><a href="#">Gundam</a></li>
+						<li><a href="#">Nendoroid</a></li>
+					</ul>
+            		
+            		
+        		</div>
+			
+        	<div class="menutitle">
+				Hãng sản xuất
+			</div>
+        		<div class="menu">
+					<ul class="submenu">
+						<li class ="f"><a href="#">Bandai</a></li>
+						<li class ="f"><a href="#">Mihoyo</a></li>
+						<li><a href="#">Good Slime</a></li>
+					</ul>
+       			</div>
+		</aside>
+<!-- InstanceBeginEditable name="EditRegion3" -->
+		<div class = "content">
+			<div id="log-in" class="tab">
+				<form onsubmit="return false">
+					<table>
+						<tr class="head">
+							<td>
+								<h1>Đăng nhập</h1>
+							</td>
+						</tr>
+						
+						<tr class="blank">
+							<td class="blank">&nbsp;
+								
+							</td>
+						</tr>											
+						
+						<tr class="email">
+							<td>
+								<label for="email" name="email">Email: </label>
+							</td>
+						
+							<td>
+								<input type="email" id="email" name="email" placeholder="Email" required>
+							</td>
+						</tr>
+						
+						<tr class="pass">
+							<td>
+								<label for="pass" name="pass">Mật khẩu:</label>
+							</td>
+							
+							<td>
+								<input type="password" id="pass" name="pass" placeholder="Mật khẩu" required>
+							</td>
+						</tr>
+						
+						<tr class="blank">
+							<td class="blank">&nbsp;
+								
+							</td>
+						</tr>						
+						
+						<tr class="submit">
+							<td>
+								<input type="button" data-tab="reset" class="trans" name="forgot" id="forgot" value="Quên mật khẩu">
+							</td>
+							
+							<td>
+								<input type="submit" class="nut" name="submit" id="submit" value="Đăng nhập">
+							</td>
+						</tr>
+						
+						<tr class="have1">
+							<td>
+								<p>Bạn chưa có tài khoản?</p>
+							</td>
+							
+							<td>
+								<a class="trans" data-tab="register" href="#">Tạo tài khoản</a>
+							</td>
+						</tr>
+						
+					</table>
+				</form>
+			</div>
+			
+			<div id="register" class="tab">
+				<form onsubmit="return false">
+					<table>
+						<tr id="head1">
+							<td>
+								<h1>Tạo tài khoản</h1>
+							</td>
+						</tr>
+						
+						<tr class="blank">
+							<td class="blank">&nbsp;
+								
+							</td>
+						</tr>						
+					
+						<tr class="name">
+							<td>
+								<label for="name" name="">Tên tài khoản:</label>
+							</td>
+							
+							<td>
+								<input type="text" name="name" id ="name" placeholder="Tên tài khoản">
+							</td>
+						</tr>
+						
+						<tr class="email">
+							<td>
+								<label for="email" name="email">Địa chỉ email: </label>
+							</td>
+						
+							<td>
+								<input type="email" id="email-register" name="email-register" placeholder="Email" required>
+							</td>
+						</tr>
+						
+						<tr class="pass">
+							<td>
+								<label for="pass" name="pass">Mật khẩu:</label>
+							</td>
+							
+							<td>
+								<input type="password" id="pass-register" name="pass-register" placeholder="Mật khẩu">
+							</td>
+						</tr>
+						
+						<tr class="submit-pass">
+							<td>
+								<label for="pass-submit" name="pass-submit">Xác nhận mật khẩu: </label>
+							</td>
+							
+							<td>
+								<input type="password" name="pass-submit" id="pass-submit" placeholder="Nhập lại mật khẩu">
+							</td>
+						</tr>
+						
+						<tr class="blank">
+							<td class="blank">&nbsp;
+								
+							</td>
+						</tr>
+						
+						<tr class="submit" id="submit-rt">
+							<td class="blank">&nbsp;
+								
+							</td>
+							
+							<td>
+								<input type="submit" class="nut" id="submit-register" name="submit" value="Tạo tài khoản">
+							</td>
+						</tr>
+						
+						<tr class="blank">
+							<td class="blank">&nbsp;
+								
+							</td>
+						</tr>
+						
+						<tr class="back">
+							<td colspan="2" style="text-align: center; white-space: nowrap">
+								<span>Bạn đã có tài khoản?</span>
+								<a class="trans" data-tab="log-in" href="#">Đăng nhập</a>
+							</td>
+						</tr>
+					</table>
+				</form>
+			</div>
+				
+			<div id="reset" class="tab">
+				<form onsubmit="return false">
+					<table>
+						<tr class="head2">
+							<td>
+								<h1>Đổi mật khẩu</h1>
+							</td>
+						</tr>
+						
+						<tr class="old-pass">
+							<td>
+								<label for="old">Mật khẩu hiện tại: </label>
+							</td>
+							
+							<td>
+								<input type="password" id="old" placeholder="Mật khẩu cũ" required>
+							</td>
+						</tr>
+						
+						<tr class="new-pass">
+							<td>
+								<label for="new">Mật khẩu mới: </label>
+							</td>
+							
+							<td>
+								<input type="password" placeholder="Mật khẩu mới" id="new"  required>
+							</td>
+						</tr>
+						
+						<tr class="again">
+							<td>
+								<label for="again">Nhập lại mật khẩu:</label>
+							</td>
+							
+							<td>
+								<input type="password" id="again-pass" placeholder="Nhập lại" required>
+							</td>
+						</tr>
+						
+						<tr class="blank">
+							<td>&nbsp;
+								
+							</td>
+						</tr>
+						
+						<tr class="submit">
+							<td>
+								<span data-tab="log-in" class="trans" id="back">&#10094;</span>
+							</td>
+							
+							<td>
+								<input type="submit" id="sub-again" value="Xác nhận">
+							</td>
+						</tr>
+					</table>
+				</form>
+			</div>
+			<footer class="footer">
+		<div class="banquyen">
+			<span>Wibu Store Copyright ©</span>
+		</div>
+		&nbsp;
+		<div class="lienhe">
+			<span>Địa chỉ: 888/100 đường 30/4 phường Phước Thắng TP.HCM</span>
+			<br>
+			<span>Facebook: xxx</span>
+			<br>
+			<span>Zalo: xxxx xxx xxx</span>
+			<br>
+			<span>Email: wibustore@gmail.com</span>
+		</div>
+	</footer>
+		</div> <!--Div cho content-->
+<!-- InstanceEndEditable -->
+<div id="wibu-nav">
+    <div id="toggle-btn-wibu">
+        <span>❮</span>
+    </div>
+
+    <div class="menu-items">
+        <a href="index.html" class="item item-1">
+            <span class="icon">🏠</span> <span class="label">Trang chủ</span>
+        </a>
+
+        <a href="SP.html" class="item item-2">
+            <span class="icon">📦</span> <span class="label">Sản phẩm</span>
+        </a>
+
+        <a href="contact.html" class="item item-3">
+            <span class="icon">💡</span> <span class="label">Thông tin</span>
+        </a>
+        
+        <a href="login.html" class="item item-4">
+            <span class="icon">👤</span> <span class="label">Đăng nhập</span>
+        </a>
+    </div>
+	
+	
+</div>
+</body>
+<!-- InstanceEnd --></html>

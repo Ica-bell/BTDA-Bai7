@@ -1,0 +1,156 @@
+form
+{
+	justify-content: center;
+	align-items: center;
+	display: flex;
+	border-radius: 12px;
+	background-image: linear-gradient(270deg, rgba(128,128,128,0.1), rgba(128,128,128,0.5));
+	margin: 0 auto;
+	margin-top: 70px;
+	padding: 30px;
+	width: 400px;
+	box-shadow: 1px 1px 10px 1px white inset;
+	border: none
+}
+
+tr.head
+{
+	transform: translate(27%,0);
+	font-weight: bold
+}
+
+tr#head1
+{
+	transform: translateX(24%);
+	font-weight: bold
+}
+
+#submit-rt
+{
+	transform: translate(5%,0)
+}
+
+tr.back
+{
+	display: inline
+}
+
+#register, #reset
+{
+	display: none
+}
+
+.tab
+{
+	width: 100%
+}
+
+input[type="text"] 
+{
+	border-radius: 12px;
+	height: 20px;
+	border: 2px solid white;
+	transition: all 0.3s ease
+}
+
+input[type="text"]:focus
+{
+	transform: scale(1.05)
+}
+
+input[type="email"]
+{
+	border-radius: 12px;
+	height: 20px;
+	border: 2px solid white;
+	transition: all 0.3s ease
+}
+
+input[type="email"]:focus
+{
+	transform: scale(1.05)
+}
+
+input[type="password"]
+{
+	border-radius: 12px;
+	height: 20px;
+	border: 2px solid white;
+	transition: all 0.3s ease
+}
+
+input[type="password"]:focus
+{
+	transform: scale(1.05)
+}
+
+input.nut
+{
+	height: 25px;
+	border-radius: 7px;
+	border: none;
+	transition: all 0.4s ease;
+	transform: translateX(25px);
+	cursor: pointer
+}
+
+input.nut:active
+{
+	transform: translate(25px, 5px)
+}
+
+input.toggle-pass
+{
+	height: 25px;
+	border-radius: 7px;
+	border: none;
+	transition: all 0.4s;
+	cursor: pointer
+}
+
+input.toggle-pass:active
+{
+	transform: translate(25px,5px)
+}
+
+input#sub-again
+{
+	border-radius: 7px;
+	height: 25px;
+	border: 2px solid white;
+	transition: all 0.3s ease;
+	cursor: pointer
+}
+
+input#sub-again:active
+{
+	transform: translate(0, 5px)
+}
+
+span#back
+{
+	transform: scale(1.3);
+	border-radius: 12px;
+	border: none;
+	user-select: none;
+	cursor: pointer
+}
+
+#forgot
+{
+	border-radius: 7px;
+	height: 25px;
+	border: 2px solid white;
+	transition: all 0.3s ease;
+	cursor: pointer
+}
+
+#forgot:active
+{
+	transform: translateY(5px)
+}
+
+footer
+{
+	top: 30px
+}
